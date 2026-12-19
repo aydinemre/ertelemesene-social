@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Privacy policy · Ertelemesene Kanal Yoneticisi</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:0 6vw;max-width:940px;background:#fbfaf5;color:#192f2e;font:17px/1.65 system-ui,sans-serif}
+header,footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1em;align-items:center;padding:25px 0;font-size:14px;border-bottom:1px solid #c4d0c9}
+header a:first-child{text-decoration:none;font-weight:740}header a:first-child:before{content:"";display:inline-block;background:#de602d;border-radius:50%;width:12px;height:12px;margin-right:9px}
+a{color:#075950;text-underline-offset:4px}a:hover{color:#b33208}main{margin:clamp(36px,8vw,84px) 0}h1,h2{text-wrap:balance;line-height:1.1;letter-spacing:-.045em}
+h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(32px,7.4vw,72px);margin:.24em 0 .4em}h2{margin:1.65em 0 .6em;font-size:24px}p{max-width:66ch}.flag{color:#98410f;font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:12px}.lead{font-size:clamp(21px,3.1vw,26px);line-height:1.35}footer{border-top:1px solid #c4d0c9;border-bottom:0;padding-bottom:50px}
+</style></head>
+<body><header><a href="./">Ertelemesene Kanal Yoneticisi</a><a href="privacy.html">Privacy policy</a></header>
+<main>
+      <h1>Privacy policy</h1>
+      <small>Last updated: 12 December 2026</small>
+      <p>
+        Ertelemesene operates this self-hosted Postiz workspace to manage social
+        media accounts owned by its operator or used by its authorized team. It
+        is a private workspace, not a public social media management service.
+        Questions and data requests can be sent to 
+        <a href="mailto:ertelemesene@gmail.com">ertelemesene@gmail.com</a>.
+      </p>
+
+      <h2>Information used by the workspace</h2>
+      <p>
+        The workspace processes team account details, connected social account
+        identifiers and profile information, OAuth access and refresh tokens,
+        uploaded media, post text and schedules, and available post or video
+        metrics such as views, likes and comments. The information available
+        depends on the platform and the permissions granted when connecting an
+        account.
+      </p>
+      <p>
+        These records support account connections, content planning and
+        publishing, and performance analysis. OAuth tokens and workspace records
+        are stored server-side in PostgreSQL. Credentials are used for requests
+        to the connected platforms within the permissions granted by the account
+        owner.
+      </p>
+
+      <h2>Metrics and retention</h2>
+      <p>
+        Post and video metrics are cached in Redis. Automatic collection is
+        generally due every six hours; a team member can also request a refresh.
+        Metric history covers up to 30 days, and cached snapshots expire within
+        30 days of their last successful update. Platform limits or errors may
+        delay an update.
+      </p>
+      <p>
+        This 30-day limit applies to the metrics cache, not to all workspace
+        records. Posts, uploaded media and connection records can remain until
+        the operator removes them. Disconnecting an account can leave stored
+        records or media behind; it is not a guarantee of complete or immediate
+        erasure.
+      </p>
+
+      <h2>Media and external services</h2>
+      <p>
+        The workspace stores uploaded media in Cloudflare R2. Media made available for
+        social platforms to fetch is accessible to anyone who has its public
+        URL. Do not upload confidential material to this public media storage.
+        Connected social platforms receive the content and requests needed for
+        the actions performed in the workspace and process them under their own
+        policies.
+      </p>
+      <p>
+        During HTTPS testing, Cloudflare Tunnel relays website requests between
+        the public address and the operator&apos;s computer. Cloudflare processes
+        the requests and technical connection data as the network provider.
+      </p>
+      <p>
+        Connecting an account does not itself approve a publication. Publishing
+        requires a schedule or publishing action created or approved by an
+        authorized workspace user. Metrics collection does not publish content.
+      </p>
+
+      <h2>YouTube and Google</h2><p>The workspace uses YouTube API Services to identify connected channels, schedule uploads and read channel statistics. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. The operator can remove access in <a href="https://myaccount.google.com/permissions">Google Account permissions</a>.</p>
+<h2>Access, revocation and removal</h2>
+      <p>
+        Account owners can revoke the workspace&apos;s grant in the relevant
+        social platform&apos;s account settings and disconnect the account in
+        Postiz. Contact the operator at 
+        <a href="mailto:ertelemesene@gmail.com">ertelemesene@gmail.com</a> to
+        request access to, correction of, or removal of workspace data. The
+        operator must also review retained database records and stored media
+        when handling a cleanup request. Revoking access does not remove content
+        already published on a social platform; manage that content on the
+        platform itself.
+      </p>
+      <p>
+        Changes to this policy will appear on this
+        page with an updated date.
+      </p>
+    </main><footer><span>Ertelemesene</span><a href="mailto:ertelemesene@gmail.com">ertelemesene@gmail.com</a></footer></body></html>
