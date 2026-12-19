@@ -10,7 +10,7 @@ h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(32px,7.4vw,72px);ma
 <body><header><a href="./">Ertelemesene Kanal Yoneticisi</a><a href="privacy.html">Privacy policy</a></header>
 <main>
       <h1>Privacy policy</h1>
-      <small>Last updated: 12 December 2026</small>
+      <small>Last updated 19 December 2026</small>
       <p>
         Ertelemesene operates this self-hosted Postiz workspace to manage social
         media accounts owned by its operator or used by its authorized team. It
@@ -72,8 +72,31 @@ h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(32px,7.4vw,72px);ma
         authorized workspace user. Metrics collection does not publish content.
       </p>
 
-      <h2>YouTube and Google</h2><p>The workspace uses YouTube API Services to identify connected channels, schedule uploads and read channel statistics. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. The operator can remove access in <a href="https://myaccount.google.com/permissions">Google Account permissions</a>.</p>
-<h2>Access, revocation and removal</h2>
+      <h2>Google sign-in and YouTube</h2>
+      <p>When the operator connects a channel, the workspace uses the Google
+        account email and profile to identify the account. It uses YouTube API
+        Services to match the channel ID and handle, upload videos and thumbnails
+        selected by the operator, check processing and visibility, and display
+        video and channel performance. The workspace reads upload lists, video
+        details and YouTube Analytics reports for those views.</p>
+      <h2>Gmail sign-in codes</h2>
+      <p>The operator separately authorizes a local mail service to send email
+        through the Gmail API. When a sign-in code is requested for the configured
+        operator address, the service sends the code and a request reference
+        from that address to the same address. The code is valid for ten minutes.
+        The service requests send-only access. It cannot use that permission to
+        read messages or contacts.</p>
+      <p>The mail service keeps its authorization in a local file restricted to
+        the operator. It checks a hashed code in memory. Sent and received
+        messages remain in the operator’s Gmail account until removed under
+        that account’s settings. The operator can revoke the permission and
+        remove the local authorization file.</p>
+      <p>See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>
+        and the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.
+        To stop future API access, remove the connection in
+        <a href="https://myaccount.google.com/permissions">Google Account permissions</a>.
+        For removal of local copies, use the contact address below.</p>
+      <h2>Access, revocation and removal</h2>
       <p>
         Account owners can revoke the workspace&apos;s grant in the relevant
         social platform&apos;s account settings and disconnect the account in
